@@ -141,12 +141,16 @@ Exposes session-isolated ChromaDB vector stores and document metadata over the *
 Run locally via MCP Inspector:
 ```bash
 mcp dev mcp_server.py
+```
+
+---
 
 ## 📂 Project Structure
 
-```
+```text
 RAG_Project/
 ├── app.py                  # Streamlit frontend & multi-session chat coordinator
+├── mcp_server.py           # Model Context Protocol (MCP) server for session document search
 ├── session_manager.py      # Session registry, vectorstore directory isolation, & lifecycle
 ├── graph.py                # LangGraph StateGraph assembly and workflow compilation
 ├── nodes.py                # Pipeline node functions (query transform, retrieve, grade, generate, check)
