@@ -96,3 +96,5 @@ langchain-tavily
 langchain-huggingface
 langsmith
 pydantic
+
+mcp[cli]

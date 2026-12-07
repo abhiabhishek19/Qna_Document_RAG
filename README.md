@@ -131,6 +131,17 @@ chroma_db/
 
 ---
 
+## 🔌 MCP Server Integration (`mcp_server.py`)
+
+Exposes session-isolated ChromaDB vector stores and document metadata over the **Model Context Protocol (MCP)** so external agent hosts (such as **Claude Desktop** or **Claude Code**) can query indexed documents directly:
+
+* **Tools:** `list_document_sessions`, `get_session_details`, `search_session_documents` (MMR retrieval)
+* **Resources:** `sessions://active`
+
+Run locally via MCP Inspector:
+```bash
+mcp dev mcp_server.py
+
 ## 📂 Project Structure
 
 ```
